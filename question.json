@@ -1,0 +1,22 @@
+[
+    {
+        "question": "Which keyword defines a function in python?",
+        "options": [
+            "A.func",
+            "B.def",
+            "C.function",
+            "D.define"
+        ],
+        "answer": "B"
+    },
+    {
+        "question": "Which data type stores key-value pairs in python?",
+        "options": [
+            "A.list",
+            "B.tuple",
+            "C.dict",
+            "D.set"
+        ],
+        "answer": "C"
+    }
+]
